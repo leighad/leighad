@@ -1,12 +1,12 @@
 ## Hi there! It's me, Leigha D 👋
 
-:octocat: I had a blast at GitHub Universe '25 and hope to see you there next year! 🪄 💫
+:octocat: Looking forward to another awesome time at GitHub Universe '26! 🪄 Will I see you there? 💫
 
 #### Why not have a laugh while you wait? https://leighad.github.io/quick-laughs/
 
 > - 💟 My first love is Ruby 💎
 > - 🌱 I’m currently learning Python and agentic AI
-> - ⭐ I've been working as an Integration Engineer for the past 4 years
+> - ⭐ I've been working as an Integration Engineer for the past 5 years
 > - 🔭 Always looking for my next adventure
 > - ⚡ Fun fact: I can break an apple in half with my bare hands! 🍎
 

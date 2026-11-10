@@ -1,6 +1,6 @@
 ## Hi there! It's me, Leigha D 👋
 
-:octocat: Looking forward to another awesome time at GitHub Universe '26! 🪄 Will I see you there? 💫
+:octocat: Looking forward to my first SF RUBY Conference '26! 🪄 Will I see you there? 💫
 
 #### Why not have a laugh while you wait? https://leighad.github.io/quick-laughs/
 

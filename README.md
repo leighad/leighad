@@ -8,7 +8,7 @@ I'm building in Rails again- feels like having great coffee with a long-lost fri
 #### Why not have a laugh while you wait? https://leighad.github.io/quick-laughs/
 
 > - 💟 My first love is Ruby 💎
-> - 🌱 I’m currently studying Python and agentic AI
+> - 🌱 I’m currently working on updating some old Rails projects
 > - ⭐ I've been working as an Integration Engineer for the past 5 years
 > - 🔭 Always looking for my next adventure
 > - 🍨 My favorite flavor is Vanilla

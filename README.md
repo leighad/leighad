@@ -11,6 +11,7 @@ I'm building in Rails again- feels like having great coffee with a long-lost fri
 > - 🌱 I’m currently studying Python and agentic AI
 > - ⭐ I've been working as an Integration Engineer for the past 5 years
 > - 🔭 Always looking for my next adventure
+> - 🍨 My favorite flavor is Vanilla
 > - ⚡ Fun fact: I can break an apple in half with my bare hands! 🍎
 
 #### 📫 How to reach me: CDVERSIONTWO@gmail.com
